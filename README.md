@@ -20,17 +20,8 @@ A full-stack event ticket booking app, built test-first (TDD). Users can browse 
 > **Demo admin:** `admin@example.com` / `Admin12345` (demo data only). Anyone can also register a normal user.
 
 ## Contents
-[Screenshots](#screenshots) · [Quick tour](#quick-tour) · [Features](#features) · [Business rules](#business-rules) · [Tech stack](#tech-stack) · [Architecture](#architecture) · [Run it locally](#run-it-locally) · [API](#api) · [Testing](#testing) · [How TDD was applied](#how-tdd-was-applied) · [Design decisions](#design-decisions) · [Deployment](#deployment) · [Known limitations](#known-limitations) · [My AI Usage](#my-ai-usage)
+ · [Quick tour](#quick-tour) · [Features](#features) · [Business rules](#business-rules) · [Tech stack](#tech-stack) · [Architecture](#architecture) · [Run it locally](#run-it-locally) · [API](#api) · [Testing](#testing) · [How TDD was applied](#how-tdd-was-applied) · [Design decisions](#design-decisions) · [Deployment](#deployment) · [Known limitations](#known-limitations) · [My AI Usage](#my-ai-usage)
 
-## Screenshots
-
-| Dashboard with search | Book dialog |
-|---|---|
-| ![Dashboard](docs/screenshots/dashboard.png) | ![Book dialog](docs/screenshots/book-dialog.png) |
-
-| My bookings | Admin |
-|---|---|
-| ![My bookings](docs/screenshots/my-bookings.png) | ![Admin](docs/screenshots/admin.png) |
 
 ## Quick tour
 
