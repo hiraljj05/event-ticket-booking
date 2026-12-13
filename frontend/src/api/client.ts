@@ -1,4 +1,5 @@
-const BASE_URL: string = import.meta.env.VITE_API_URL ?? '';
+const BASE_URL: string = (import.meta.env.VITE_API_URL ?? '').replace(/\/+$/, '');
+
 const TOKEN_KEY = 'token';
 
 
