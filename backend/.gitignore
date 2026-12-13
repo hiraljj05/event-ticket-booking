@@ -1,0 +1,22 @@
+# dependencies
+node_modules/
+
+# build output and reports
+dist/
+build/
+coverage/
+
+# secrets: never commit these (the .env.example files ARE committed)
+.env
+.env.*
+!.env.example
+
+# local databases
+*.db
+*.db-journal
+
+# misc
+*.log
+.DS_Store
+*.bundle
+/src/generated/prisma
