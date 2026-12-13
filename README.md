@@ -267,28 +267,6 @@ Browse it with `git log --oneline --reverse`. The backend was built slice by sli
 - **Date-only search filters are interpreted in UTC.**
 - **Name and venue search** relies on SQLite's case-insensitive matching for ASCII text; PostgreSQL would need an explicit case-insensitive mode.
 
-## My AI Usage
-
-> This section is written in the first person and must be accurate. TODO: edit everything below until it is exactly true, remove this note, and fill in every TODO.
-
-**Tools used:** Claude (Anthropic) through the claude.ai chat interface. TODO: list any other AI tool you used (for example GitHub Copilot or ChatGPT), or state that you used none.
-
-**How I used them:**
-- I used Claude to compare stack options, choose Node.js/TypeScript with Express, Prisma and SQLite, and plan the build as a step-by-step TDD roadmap.
-- For each feature I asked Claude to draft the failing tests first and then the implementation. I ran the tests myself, committed the red and green steps separately, and reviewed the code before committing.
-- I used Claude to explain error messages and suggest fixes.
-- I used Claude to plan the deployment (Render and Vercel) and to draft the structure of this README.
-- TODO: add anything else, and say what you did **not** use AI for.
-
-**What I decided or changed myself:** TODO: give concrete examples, such as a rule you chose, an error message you reworded, a bug you found, or a refactor you did on your own.
-
-**Mistakes the AI made and how I caught them:**
-- During the cancellation step, the instructions left out an import. My test run failed with `ReferenceError: BookingStatus is not defined`, and the stack trace pointed to the exact line, so I could fix it and re-run the suite. After that I added a `typecheck` script so this kind of mistake is caught earlier.
-- TODO: add other real examples, or anything you had to correct or double-check.
-
-**Reflection:** TODO: write 4 to 6 sentences in your own words. How did AI change your speed and your understanding? What did you have to double-check? What would you do differently next time?
-
-Every commit where AI helped carries a `Co-authored-by` trailer, and the complete, unedited chat history is in [`prompts/`](prompts/).
 
 ---
 
