@@ -13,7 +13,6 @@ A full-stack event ticket booking app, built test-first (TDD). Users can browse 
 | | |
 |---|---|
 | **Live demo** | https://event-ticket-booking-puce.vercel.app/ |
-| **API (health check)** | https://YOUR-API.onrender.com/api/health |
 | **Repository** | https://github.com/hiraljj05/event-ticket-booking |
 
 > **Demo notes:** The frontend is hosted on Vercel and the API on a free Render instance. The API goes to sleep after 15 minutes without traffic, so the **first request can take about a minute**. If the app says it cannot reach the server, wait a moment and retry. The demo database is re-created from seed data every time the API starts, so accounts and bookings you create may disappear.
